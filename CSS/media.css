@@ -1,0 +1,25 @@
+@media(min-width:575px){
+    .my-width{
+        width: 100%;
+    form{
+        padding: 0;
+    }
+}
+}
+@media(min-width:768px){
+
+    .my-width{
+        width: 100%;
+}
+      form{
+        padding: 0;
+    }
+}
+@media(min-width:992px){
+    .my-width{
+        width: 100%;
+}
+      form{
+        padding: 0;
+    }
+}
